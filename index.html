@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WakeTide: wake gently, then prove you are up</title>
+  <meta name="description" content="No loud siren. WakeTide ramps sound over 30 minutes, then asks you to hold to confirm you are awake. Get it from Play Store and App Store.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="oklch(0.965 0.012 85)">
+  <link rel="canonical" href="https://waketide.app/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+
+  <link rel="preload" as="image" type="image/avif" href="assets/screenshots/01-hero-wake-before-shock-800.avif" media="(min-width: 921px)">
+  <link rel="preload" as="image" type="image/webp" href="assets/screenshots/01-hero-wake-before-shock-480.webp" media="(max-width: 920px)">
+  <link rel="stylesheet" href="styles.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="WakeTide: wake gently, then prove you are up">
+  <meta property="og:description" content="No loud siren. Ramp sound over 30 minutes, then hold to confirm you are awake.">
+  <meta property="og:url" content="https://waketide.app/">
+  <meta property="og:image" content="https://waketide.app/assets/screenshots/01-hero-wake-before-shock-1280.webp">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "WakeTide",
+    "description": "WakeTide is a calm alarm. No loud siren. It ramps sound over a preparation window, then asks you to hold to confirm you are awake.",
+    "url": "https://waketide.app/",
+    "applicationCategory": "MobileApplication",
+    "operatingSystem": "Android, iOS",
+    "featureList": [
+      "Gradual preparation window before wake time, default 30 minutes",
+      "Three stages: theta, alpha, beta",
+      "Wake confirmation by long press for 3 seconds",
+      "Bounded fallback escalation that stops safely",
+      "Per-alarm snooze, default 5 minutes, limit 3",
+      "Offline-first with restart recovery"
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "WakeTide"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="shell nav-inner">
+      <a class="brand" href="#top" aria-label="WakeTide home">
+        <img class="brand-mark" src="assets/favicon.svg" alt="" width="34" height="34">
+        <span>WakeTide</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#shots">App</a></li>
+        </ul>
+      </nav>
+      <a class="button nav" href="#get">Get app</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="top" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow rise"><span class="tick" aria-hidden="true"></span>Simple morning alarm</p>
+          <h1 id="hero-title" class="rise delay-1">Wake <span class="accent">gently</span>. Then prove you are up.</h1>
+          <p class="lede rise delay-2">No siren. WakeTide ramps sound over 30 minutes, then asks you to hold to confirm you are awake.</p>
+          <div class="store-buttons rise delay-3" aria-label="Mobile app downloads">
+            <a class="store-button" href="#get" data-placeholder="Add Play Store URL" aria-label="Get it from Play Store. Play Store URL placeholder.">
+              <span><small>Android app on</small><strong>Get it from Play Store</strong></span>
+            </a>
+            <a class="store-button app-store" href="#get" data-placeholder="Add App Store URL" aria-label="Get it from App Store. App Store URL placeholder.">
+              <span><small>iPhone app on</small><strong>Get it from App Store</strong></span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="object-stage rise delay-2" id="hero-object">
+          <svg class="signature" viewBox="0 0 600 900" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.22"/>
+                <stop offset="60%" stop-color="var(--accent)" stop-opacity="0.06"/>
+                <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <circle class="sun-glow" cx="300" cy="360" r="300" fill="url(#sunGlow)"/>
+            <g class="tide-lines" fill="none" stroke="var(--accent)" stroke-width="1.5">
+              <path class="tide-line" d="M40 470 H560"/>
+              <path class="tide-line" d="M90 520 H510"/>
+              <path class="tide-line" d="M150 566 H450"/>
+            </g>
+            <circle class="sun" cx="300" cy="470" r="46" fill="var(--accent)"/>
+          </svg>
+
+          <span class="chip chip-a" aria-hidden="true">30 min ramp</span>
+          <span class="chip chip-b" aria-hidden="true">3 stages</span>
+          <span class="chip chip-c" aria-hidden="true">hold 3s</span>
+
+          <picture>
+            <source type="image/avif" srcset="assets/screenshots/01-hero-wake-before-shock-800.avif">
+            <source type="image/webp" srcset="assets/screenshots/01-hero-wake-before-shock-480.webp 480w, assets/screenshots/01-hero-wake-before-shock-800.webp 800w, assets/screenshots/01-hero-wake-before-shock-1280.webp 1280w" sizes="(max-width: 920px) 88vw, 440px">
+            <img src="assets/screenshots/01-hero-wake-before-shock.png" width="1290" height="2796" alt="WakeTide screen showing a calm wake before the shock" loading="eager" fetchpriority="high" decoding="async">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="thesis shell reveal" aria-label="Thesis">
+      <p>Most alarms <span class="accent">shout</span> at a sleeping brain. WakeTide waits, ramps, then makes sure you are up.</p>
+    </section>
+
+    <section class="section shell" id="how" aria-labelledby="how-title">
+      <p class="eyebrow reveal"><span class="tick" aria-hidden="true"></span>How it works</p>
+      <h2 id="how-title" class="reveal">Three stages, <span class="accent">zero</span> jolt.</h2>
+
+      <ol class="timeline">
+        <li class="timeline-step reveal">
+          <span class="timeline-index">01</span>
+          <h3>Theta</h3>
+          <p>Sound stays <span class="accent">low</span> and slow.</p>
+        </li>
+        <li class="timeline-step reveal">
+          <span class="timeline-index">02</span>
+          <h3>Alpha</h3>
+          <p>Volume <span class="accent">climbs</span> a little.</p>
+        </li>
+        <li class="timeline-step reveal">
+          <span class="timeline-index">03</span>
+          <h3>Beta</h3>
+          <p>Full, still <span class="accent">calm</span>.</p>
+        </li>
+      </ol>
+
+      <div class="hold-row">
+        <figure class="hold-shot reveal">
+          <picture>
+            <source type="image/webp" srcset="assets/screenshots/02-three-stages-zero-jolt-480.webp 480w, assets/screenshots/02-three-stages-zero-jolt-800.webp 800w, assets/screenshots/02-three-stages-zero-jolt-1280.webp 1280w" sizes="(max-width: 920px) 80vw, 360px">
+            <img src="assets/screenshots/02-three-stages-zero-jolt.png" width="1290" height="2796" alt="WakeTide three stages zero jolt screen" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <div class="hold-copy reveal">
+          <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Make sure you are up</p>
+          <h3>Hold to <span class="accent">confirm</span>.</h3>
+          <p>Press and hold <code>I'm awake</code> for 3 seconds. Let go early and the sound ramps again, capped at 10 minutes. No accidental single tap turns it off.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="shots" aria-labelledby="shots-title">
+      <p class="eyebrow reveal"><span class="tick" aria-hidden="true"></span>App</p>
+      <h2 id="shots-title" class="reveal">Real screens. <span class="accent">No</span> tour.</h2>
+
+      <div class="gallery">
+        <figure class="shot shot-tall reveal">
+          <picture>
+            <source type="image/webp" srcset="assets/screenshots/03-hold-to-confirm-480.webp 480w, assets/screenshots/03-hold-to-confirm-800.webp 800w, assets/screenshots/03-hold-to-confirm-1280.webp 1280w" sizes="(max-width: 560px) 90vw, (max-width: 920px) 45vw, 380px">
+            <img src="assets/screenshots/03-hold-to-confirm.png" width="1290" height="2796" alt="WakeTide hold to confirm screen" loading="lazy" decoding="async">
+          </picture>
+          <figcaption>Hold to <span class="accent">confirm</span></figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <picture>
+            <source type="image/webp" srcset="assets/screenshots/04-wake-consistency-480.webp 480w, assets/screenshots/04-wake-consistency-800.webp 800w, assets/screenshots/04-wake-consistency-1280.webp 1280w" sizes="(max-width: 560px) 90vw, (max-width: 920px) 45vw, 340px">
+            <img src="assets/screenshots/04-wake-consistency.png" width="1290" height="2796" alt="WakeTide wake consistency screen" loading="lazy" decoding="async">
+          </picture>
+          <figcaption>Wake <span class="accent">history</span></figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <picture>
+            <source type="image/webp" srcset="assets/screenshots/02-three-stages-zero-jolt-480.webp 480w, assets/screenshots/02-three-stages-zero-jolt-800.webp 800w, assets/screenshots/02-three-stages-zero-jolt-1280.webp 1280w" sizes="(max-width: 560px) 90vw, (max-width: 920px) 45vw, 340px">
+            <img src="assets/screenshots/02-three-stages-zero-jolt.png" width="1290" height="2796" alt="WakeTide three stages screen" loading="lazy" decoding="async">
+          </picture>
+          <figcaption>Three <span class="accent">gentle</span> stages</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section shell" id="get" aria-labelledby="get-title">
+      <div class="cta-band reveal">
+        <div>
+          <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Mobile app</p>
+          <h2 id="get-title">Get WakeTide on mobile.</h2>
+          <p>Play Store and App Store links go live when the app is listed.</p>
+        </div>
+        <div class="store-buttons" aria-label="Mobile app downloads">
+          <a class="store-button" href="#get" data-placeholder="Add Play Store URL" aria-label="Get it from Play Store. Play Store URL placeholder.">
+            <span><small>Android app on</small><strong>Get it from Play Store</strong></span>
+          </a>
+          <a class="store-button app-store" href="#get" data-placeholder="Add App Store URL" aria-label="Get it from App Store. App Store URL placeholder.">
+            <span><small>iPhone app on</small><strong>Get it from App Store</strong></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <p class="footer-brand"><img src="assets/favicon.svg" alt="" width="26" height="26"><strong>WakeTide</strong></p>
+        <p class="small">Gradual-wake alarm. No medical claim. No never-fail claim.</p>
+      </div>
+      <ul class="footer-links" aria-label="Footer">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#shots">App</a></li>
+        <li><a href="#get">Get app</a></li>
+      </ul>
+    </div>
+  </footer>
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+  <script src="script.js" defer></script>
+</body>
+</html>

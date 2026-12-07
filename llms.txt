@@ -1,0 +1,19 @@
+# WakeTide
+
+WakeTide is a gradual-wake alarm app. Harsh sirens are replaced with slow wake, deliberate confirmation, safe fallback. For people who hate harsh mornings or sleep through alarms, WakeTide fixes the bad first minute. A preparation window before wake time starts quietly but audibly, rises through theta, alpha, beta, then asks for deliberate confirmation. If the user does not confirm, a bounded fallback ramps up and stops safely. Source app also describes snooze, repeats, timezone-aware scheduling, offline-first operation, restart recovery, wake history, basic stats, and Pro entitlement. No medical claims. No never-fail claim. No billing claims. Public brand WakeTide. Internal app codename Dawn. App code not modified.
+
+Primary actions on this site: Get it from Play Store and Get it from App Store. Placeholder buttons. Play Store not uploaded yet. Add verified Play Store and App Store URLs when available. No invented store link.
+
+Site: https://waketide.app/
+Robots: https://waketide.app/robots.txt
+Sitemap: https://waketide.app/sitemap.xml
+
+Key facts:
+- Default preparation duration 30 minutes.
+- Stage split theta 10, alpha 10, beta 10 for default. Under 5 minutes simplified ramp.
+- Intensity soft, normal, strong.
+- Long-press I'm awake for 3 seconds.
+- Fallback delay soft 3 minutes, normal 2 minutes, strong 1 minute. Maximum fallback window 10 minutes.
+- Snooze default 5 minutes, limit 3, max 15 minutes.
+- Offline-first, restart recovery, timezone-aware, notification permission handling.
+- History statuses completed, missed, cancelled.

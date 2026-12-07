@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="WakeTide">
+  <rect width="64" height="64" rx="14" fill="oklch(0.985 0.006 85)"/>
+  <path d="M12 40 C20 32 28 32 36 40 C44 48 52 48 56 40" fill="none" stroke="oklch(0.63 0.180 28)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M12 28 C20 20 28 20 36 28 C44 36 52 36 56 28" fill="none" stroke="oklch(0.20 0.018 250)" stroke-width="3" stroke-linecap="round" opacity="0.82"/>
+</svg>
